@@ -7,6 +7,11 @@
   <a href="https://linkedin.com/in/rujit-shrestha-4427bb35a/" target="_blank" rel="noopener">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  
+  <p align="center">
+  <a href="https://www.rujit.com.np/" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 
  
 </p>
